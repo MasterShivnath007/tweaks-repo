@@ -1,0 +1,37 @@
+Package: com.nightwind.swiggyjbbypass
+Name: SwiggyJBBypass
+Version: 0.0.4
+Architecture: iphoneos-arm
+Description: Swiggy 5.0.7 jailbreak-detection bypass (iOS 14 resume + update-banner fix)
+Maintainer: Nightwind
+Author: Nightwind
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.nightwind.swiggyjbbypass_0.0.4_iphoneos-arm.deb
+Size: 6570
+MD5sum: 86775da17f1ee311f7c6fee901cd9585
+SHA1: fd59520d28c4c98690ffa1c6a7427f2c70f2f1be
+SHA256: fa552a05c085519a1e17973a49c7daa94b0aed5b38cd310d1da42554341e6eb3
+
+Package: com.nightwind.amazoncompat
+Name: AmazonCompat
+Version: 0.0.2-1
+Architecture: iphoneos-arm
+Description: iOS 14 compatibility tweak for Amazon India 21.18.0 (NULL weak-import slot repair + spoofs)
+ Tested configuration:
+ - Tweaked app: Amazon India com.amazon.AmazonIN, IPA version 21.18.0 (build 574585.0), original Apple-signed App Store IPA (untouched binary, FairPlay cryptid 1)
+ - Device: iPhone 12 mini (iPhone13,1), iOS 14.3 (18C66), jailbreak Taurine (rootful, no /var/jb)
+ - Tweak version: AmazonCompat 0.0.2
+ - Native resolution confirmed 375x812 pt @3x (nativeBounds 1080x2340, nativeScale 2.88)
+ - Spoofs active: CFBundleShortVersionString 27.13.2, CFBundleVersion 9999, UIDevice.systemVersion 15.0, operatingSystemVersionString "Version 15.0 (Build 19A346)"; JB probe paths + cydia/sileo/zbra/filza URLs return false/NO
+ Requires the app's original IPA (not any minOS-patched or re-signed repack).
+ May work on other iOS 14.x; untested. Not tested on other iOS versions or other Amazon bundle ids.
+Maintainer: Nightwind
+Author: Nightwind
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.nightwind.amazoncompat_0.0.2-1_iphoneos-arm.deb
+Size: 6326
+MD5sum: f9d3b5741ad6c2f3de8a11e720bb643b
+SHA1: 7a7f7a3d6481d478e524bdfa68c75814fddce1d8
+SHA256: fa334e56d1c941c380395871a99ef6b624adbd80aaf29c9a66f9111d73111829

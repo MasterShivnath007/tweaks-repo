@@ -1,0 +1,33 @@
+# Shivnath Tweaks — unified Sileo / Zebra / Cydia source
+
+Single APT repository for all tweaks by **MasterShivnath007** (rootful
+`iphoneos-arm`, iOS 14.x / Taurine tested).
+
+## Add in Sileo
+
+`sileo://source/https://mastershivnath007.github.io/tweaks-repo/`
+
+or manually: Sileo -> Sources -> + -> `https://mastershivnath007.github.io/tweaks-repo/`
+(Zebra / Cydia: add the same URL as a source).
+
+## Packages
+
+| Package | Version | Description |
+|---|---|---|
+| `com.nightwind.swiggyjbbypass` (SwiggyJBBypass) | 0.0.4 | Swiggy 5.0.7 jailbreak-detection bypass + update-banner suppression on iOS 14.3 |
+| `com.nightwind.amazoncompat` (AmazonCompat) | 0.0.2-1 | iOS 14 compatibility fix for Amazon India 21.18.0 (build 574585.0) + version/iOS spoof + JB bypass |
+
+Both packages are rootful only (no `/var/jb`, not for rootless jailbreaks).
+
+## Old per-tweak sources (still work)
+
+- https://mastershivnath007.github.io/swiggyjbbypass-repo/
+- https://mastershivnath007.github.io/amazoncompat-repo/
+
+These now mirror the same package list; new installs should use the unified URL above.
+
+## Repository layout
+
+- `pool/` — `.deb` packages
+- `Packages`, `Packages.gz`, `Packages.bz2` — APT index
+- `Release` — source metadata (Origin/Label: Shivnath Tweaks, Suite stable, Codename ios)
