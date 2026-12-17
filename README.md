@@ -32,3 +32,7 @@ These now mirror the same package list; new installs should use the unified URL 
 - `pool/` — `.deb` packages
 - `Packages`, `Packages.gz`, `Packages.bz2` — APT index
 - `Release` — source metadata (Origin/Label: Shivnath Tweaks, Suite stable, Codename ios)
+
+## Sponsor
+
+If this tweak helps you, consider sponsoring: https://github.com/sponsors/MasterShivnath007
