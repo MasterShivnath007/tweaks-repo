@@ -35,3 +35,24 @@ Size: 6326
 MD5sum: f9d3b5741ad6c2f3de8a11e720bb643b
 SHA1: 7a7f7a3d6481d478e524bdfa68c75814fddce1d8
 SHA256: fa334e56d1c941c380395871a99ef6b624adbd80aaf29c9a66f9111d73111829
+
+Package: com.nightwind.olacompat
+Name: OlaCompat
+Version: 0.0.1-1
+Architecture: iphoneos-arm
+Description: iOS 14 compatibility tweak for Ola 4.9.61 (TLS cert-pinning bypass + synthetic 200 for retired root probe + jailbreak bypass)
+ Tested configuration:
+ - Tweaked app: Ola olacabs.OlaCabs 4.9.61 (force-installed IPA, minOS 14.4)
+ - Device: iPhone 12 mini (iPhone13,1), iOS 14.3 (18C66), jailbreak Taurine (rootful, no /var/jb)
+ - Tweak version: OlaCompat 0.0.1-1; location permission granted
+ - Leave app-version/iOS spoofing OFF for Ola
+ Untested on other iOS versions, devices or Ola versions.
+Maintainer: Nightwind
+Author: Nightwind
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: pool/com.nightwind.olacompat_0.0.1-1_iphoneos-arm.deb
+Size: 13970
+MD5sum: fa12b480a90f918b106d07d9f7c64bc4
+SHA1: 81a24cc1a918037220608183df7c9de5c1aa0811
+SHA256: a476654a913592978fca5615159b9af9de9e7605d4af575c784481a4083e4ee4
