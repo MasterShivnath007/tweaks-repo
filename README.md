@@ -17,6 +17,7 @@ or manually: Sileo -> Sources -> + -> `https://mastershivnath007.github.io/tweak
 | `com.shivnath.swiggyjbbypass` (SwiggyJBBypass) | 0.0.4 | Swiggy 5.0.7 jailbreak-detection bypass + update-banner suppression on iOS 14.3 |
 | `com.shivnath.amazoncompat` (AmazonCompat) | 0.0.2-1 | iOS 14 compatibility fix for Amazon India 21.18.0 (build 574585.0) + version/iOS spoof + JB bypass |
 | `com.shivnath.olacompat` (OlaCompat) | 0.0.1-1 | iOS 14 compatibility fix for Ola 4.9.61 (TLS pinning bypass + synthetic 200 for retired root probe + JB bypass) |
+| `com.shivnath.etmoneycompat` (ETMoneyCompat) | 0.0.1-1 | iOS 14 compatibility fix for ET Money 5.3.31 (drops NetworkManager force-update notification on HTTP 405/409, blocks ForceUpdateView, version spoof 5.10.03/9999, JB probe bypass) |
 
 All packages are rootful only (no `/var/jb`, not for rootless jailbreaks).
 
