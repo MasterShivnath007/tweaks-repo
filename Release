@@ -5,13 +5,13 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
-Description: Unified Sileo/Zebra source for Shivnath tweaks - SwiggyJBBypass 0.0.4 (Swiggy 5.0.7 iOS 14 JB bypass), AmazonCompat 0.0.2-1 (Amazon India 21.18.0 iOS 14 fix), OlaCompat 0.0.1-1 (Ola 4.9.61 iOS 14 fix), ETMoneyCompat 0.0.1-1 (ET Money 5.3.31 iOS 14 fix), PhonePeCompat 0.2.0 (PhonePe iOS 14 fix + minimize/blur + version spoof) and WARailOneBypass 0.20.0 (RailOne JB detection bypass + AppProtect gate). Rootful iphoneos-arm only.
-Date: Fri, 18 Dec 2026 15:49:12 UTC
+Description: Unified Sileo/Zebra source for Shivnath tweaks - SwiggyJBBypass 0.0.4, AmazonCompat 0.0.2-1, OlaCompat 0.0.1-1, ETMoneyCompat 0.0.1-1, PhonePeCompat 0.2.0 (PhonePe iOS 14 fix + minimize/blur + version spoof) and WARailOneBypass 0.20.0 (RailOne JB detection bypass + AppProtect gate + libRailOneCompat shim). Rootful iphoneos-arm only.
+Date: Fri, 18 Dec 2026 16:26:41 UTC
 MD5Sum:
- 5764f8180e5738c51422d865e645c397 3996 Packages
- af2b8e603d9a2ec3869d79af20432236 1641 Packages.gz
- eaab14c68b5d7cd8595401923c5de450 1774 Packages.bz2
+ 7e37f113a6b8466adbcdedb979050e8b 4071 Packages
+ e835f3ed5ad3c3c31cf4d9c568583d1f 1651 Packages.gz
+ 4030a37225405b3250fa3458316dad34 1774 Packages.bz2
 SHA256:
- 5203e51647b6d6a2dc373557d2ea580943269b650dfae77ead031146c52ea4df 3996 Packages
- 9835099c6c8d7d28631243f6f5e87588d73985e06cfcf4659e74b6ee7f0c9246 1641 Packages.gz
- b9bf0166c38d8c93bf4ebac0b898c1e90aa18167a9aeb7f4eb67d5782b363d61 1774 Packages.bz2
+ 302a85209ea51f0925924c4cc001d6d2095378e3439c75cf65602680b6b98bf5 4071 Packages
+ 12ef172a3a87b1439fa903cdb4357f8e66fb876020f34fb4dc6e2a6010d42a0c 1651 Packages.gz
+ 202173eb731bf52e85d8cfd0fccfbd787606a616a7fc50107fd98a5ad163d5b9 1774 Packages.bz2

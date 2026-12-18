@@ -79,7 +79,7 @@ MD5sum: 8645e5b48f2b1cdc6252627c304d9539
 SHA1: 2a845c7ab458fdd1ff43a2ee577c0ac6a8c6ac96
 SHA256: 87ccfc580855da0d74255347527613f4b70f64adfaabf9bc79b57ca00d0c10aa
 
-Package: com.user.warelay14.railonebypass
+Package: com.shivnath.railonebypass
 Name: WARailOneBypass
 Version: 0.20.0
 Architecture: iphoneos-arm
@@ -88,8 +88,10 @@ Maintainer: MasterShivnath007
 Author: MasterShivnath007
 Section: Tweaks
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: pool/com.user.warelay14.railonebypass_0.20.0_iphoneos-arm.deb
-Size: 21172
-MD5sum: 8c0fa187f2fba1be003bef1d1d6a0acb
-SHA1: 92470dfe87667025eff7ad8e3956ff30ba507c2d
-SHA256: d3605d2846bfda22a24e3ff7638e2062fc1c725efe5ea6f8691190d6deae4739
+Conflicts: com.user.warelay14.railonebypass
+Replaces: com.user.warelay14.railonebypass
+Filename: pool/com.shivnath.railonebypass_0.20.0_iphoneos-arm.deb
+Size: 20886
+MD5sum: d4f9f353ab85f3c1d34d8959167fecc7
+SHA1: a5e58b606ba50d3fc824867136d9cf6359b347c0
+SHA256: 71b35771ca86a9c75ab181494868dd1bd0edbc3ca3e6a68d03d922a0e477daa0
