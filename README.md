@@ -1,7 +1,7 @@
 # Shivnath Tweaks — unified Sileo / Zebra / Cydia source
 
-Single APT repository for all tweaks by **MasterShivnath007** (rootful
-`iphoneos-arm`, iOS 14.x / Taurine tested).
+Single APT source for iOS 14 compatibility tweaks by **MasterShivnath007**
+(rootful `iphoneos-arm`, tested on Taurine).
 
 ## Add in Sileo
 
@@ -12,32 +12,18 @@ or manually: Sileo -> Sources -> + -> `https://mastershivnath007.github.io/tweak
 
 ## Packages
 
-| Package | Version | Description |
-|---|---|---|
-| `com.shivnath.swiggyjbbypass` (SwiggyJBBypass) | 0.0.4 | Swiggy 5.0.7 jailbreak-detection compatibility fix + update-banner suppression on iOS 14.3 |
-| `com.shivnath.amazoncompat` (AmazonCompat) | 0.0.2-1 | iOS 14 compatibility fix for Amazon India 21.18.0 (build 574585.0) + version/iOS spoof + JB bypass |
-| `com.shivnath.olacompat` (OlaCompat) | 0.0.1-1 | iOS 14 compatibility fix for Ola 4.9.61 (TLS pinning bypass + synthetic 200 for retired root probe + JB bypass) |
-| `com.shivnath.etmoneycompat` (ETMoneyCompat) | 0.0.1-1 | iOS 14 compatibility fix for ET Money 5.3.31 (drops NetworkManager force-update notification on HTTP 405/409, blocks ForceUpdateView, version spoof 5.10.03/9999, JB probe bypass) |
-| `com.shivnath.phonepecompat` (PhonePeCompat) | 0.2.0 | iOS 14 compatibility fix for PhonePe: dismisses "App not supported" on relaunch, clears the minimize → restore TouchID/blur lock window, strips server HTML from tiles, version/build/iOS spoof |
-| `com.shivnath.railonecompat` (RailOneCompat) | 0.20.0 | RailOne jailbreak-detection compatibility fix (IOSSecuritySuite/AppProtectt/CYF/RJSniffer) + AppProtect gate dismissal; installs the libRailOneCompat libc++ shim for the patched Runner binary |
+| Tweak | Package id | Version | What it does | Tested app |
+|---|---|---|---|---|
+| [SwiggyJBBypass](https://github.com/MasterShivnath007/swiggyjbbypass) ([deb](https://github.com/MasterShivnath007/swiggyjbbypass/releases/download/v0.0.4/com.shivnath.swiggyjbbypass_0.0.4_iphoneos-arm.deb)) | `com.shivnath.swiggyjbbypass` | 0.0.4 | Keeps Swiggy working normally on iOS 14.3. | Swiggy 5.0.7 |
+| [AmazonCompat](https://github.com/MasterShivnath007/amazoncompat) ([deb](https://github.com/MasterShivnath007/amazoncompat/releases/download/v0.0.2-1/com.shivnath.amazoncompat_0.0.2-1_iphoneos-arm.deb)) | `com.shivnath.amazoncompat` | 0.0.2-1 | Keeps Amazon India working normally on iOS 14.3. | Amazon India 21.18.0 |
+| [OlaCompat](https://github.com/MasterShivnath007/olacompat) ([deb](https://github.com/MasterShivnath007/olacompat/releases/download/v0.0.1-1/com.shivnath.olacompat_0.0.1-1_iphoneos-arm.deb)) | `com.shivnath.olacompat` | 0.0.1-1 | Keeps Ola working normally on iOS 14.3. | Ola 4.9.61 |
+| [PhonePeCompat](https://github.com/MasterShivnath007/phonepecompat) ([deb](https://github.com/MasterShivnath007/phonepecompat/releases/download/v0.2.0/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb)) | `com.shivnath.phonepecompat` | 0.2.0 | Keeps PhonePe working normally on iOS 14.3, including after backgrounding the app. | PhonePe 5.7.00 |
+| [RailOneCompat](https://github.com/MasterShivnath007/railonecompat) ([deb](https://github.com/MasterShivnath007/railonecompat/releases/download/v0.20.0/com.shivnath.railonecompat_0.20.0_iphoneos-arm.deb)) | `com.shivnath.railonecompat` | 0.20.0 | Keeps RailOne working normally on iOS 14.3; its Runner binary needs a manual patch and re-sign. | RailOne 2.1.86 |
 
 All packages are rootful only (no `/var/jb`, not for rootless jailbreaks).
+Respring after installing. Full READMEs are on each linked GitHub repo.
 
-## Projects
-
-Full source, build files and direct downloads:
-
-- [PhonePeCompat](https://github.com/MasterShivnath007/phonepecompat) ([Pages preview](projects/PhonePe/)) — [`com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb`](pool/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb)
-- [RailOneCompat](https://github.com/MasterShivnath007/railonecompat) ([Pages preview](projects/RailOneCompat/)) — [`com.shivnath.railonecompat_0.20.0_iphoneos-arm.deb`](pool/com.shivnath.railonecompat_0.20.0_iphoneos-arm.deb)
-
-## Old per-tweak sources (still work)
-
-- https://mastershivnath007.github.io/swiggyjbbypass-repo/
-- https://mastershivnath007.github.io/amazoncompat-repo/
-
-These now mirror the same package list; new installs should use the unified URL above.
-
-## Repository layout
+## Source files
 
 - `pool/` — `.deb` packages
 - `Packages`, `Packages.gz`, `Packages.bz2` — APT index
@@ -45,4 +31,4 @@ These now mirror the same package list; new installs should use the unified URL 
 
 ## Sponsor
 
-If this tweak helps you, consider sponsoring: https://github.com/sponsors/MasterShivnath007
+If these help you, consider sponsoring: https://github.com/sponsors/MasterShivnath007

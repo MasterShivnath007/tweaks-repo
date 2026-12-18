@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shivnath Tweaks — Sileo / Zebra source</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #111; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #111; }
   code, a.btn { word-break: break-all; }
   table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
   th, td { text-align: left; padding: .5rem; border-bottom: 1px solid #ddd; vertical-align: top; }
@@ -15,21 +15,19 @@
 </head>
 <body>
 <h1>Shivnath Tweaks</h1>
-<p>Unified Sileo / Zebra / Cydia source for tweaks by MasterShivnath007 (rootful <code>iphoneos-arm</code>, iOS 14.x / Taurine tested).</p>
+<p>Unified Sileo / Zebra / Cydia source for iOS 14 compatibility tweaks by MasterShivnath007 (rootful <code>iphoneos-arm</code>, tested on Taurine).</p>
 <a class="btn" href="sileo://source/https://mastershivnath007.github.io/tweaks-repo/">Add to Sileo</a>
 <p>Or add manually in Sileo / Zebra: <code>https://mastershivnath007.github.io/tweaks-repo/</code></p>
 <h2>Packages</h2>
 <table>
-<tr><th>Package</th><th>Version</th><th>Description</th></tr>
-<tr><td>SwiggyJBBypass<br><code>com.shivnath.swiggyjbbypass</code></td><td>0.0.4</td><td>Swiggy 5.0.7 jailbreak-detection compatibility fix + update-banner suppression on iOS 14.3</td></tr>
-<tr><td>AmazonCompat<br><code>com.shivnath.amazoncompat</code></td><td>0.0.2-1</td><td>iOS 14 compatibility fix for Amazon India 21.18.0 (build 574585.0) + version/iOS spoof + JB bypass</td></tr>
-<tr><td>OlaCompat<br><code>com.shivnath.olacompat</code></td><td>0.0.1-1</td><td>iOS 14 compatibility fix for Ola 4.9.61 (TLS pinning bypass + synthetic 200 for retired root probe + JB bypass)</td></tr>
-<tr><td>ETMoneyCompat<br><code>com.shivnath.etmoneycompat</code></td><td>0.0.1-1</td><td>iOS 14 compatibility fix for ET Money 5.3.31 (drops the force-update notification posted on HTTP 405/409 so ForceUpdateView never appears + version spoof 5.10.03/9999 + JB probe bypass)</td></tr>
-<tr><td><a href="https://github.com/MasterShivnath007/phonepecompat">PhonePeCompat</a> (<a href="projects/PhonePe/">preview</a>)<br><code>com.shivnath.phonepecompat</code></td><td>0.2.0</td><td>iOS 14 fix for PhonePe: dismisses "App not supported" on relaunch + clears the minimize → restore TouchID/blur lock window + strips server HTML from tiles + version/build/iOS spoof. <a href="pool/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb">deb</a></td></tr>
-<tr><td><a href="https://github.com/MasterShivnath007/railonecompat">RailOneCompat</a> (<a href="projects/RailOneCompat/">preview</a>)<br><code>com.shivnath.railonecompat</code></td><td>0.20.0</td><td>RailOne jailbreak-detection compatibility fix (IOSSecuritySuite/AppProtectt/CYF/RJSniffer) + AppProtect gate dismissal; installs the libRailOneCompat shim for the patched Runner binary. <a href="pool/com.shivnath.railonecompat_0.20.0_iphoneos-arm.deb">deb</a></td></tr>
+<tr><th>Tweak</th><th>Package id</th><th>Version</th><th>What it does</th><th>Tested app</th></tr>
+<tr><td><a href="https://github.com/MasterShivnath007/swiggyjbbypass">SwiggyJBBypass</a> (<a href="https://github.com/MasterShivnath007/swiggyjbbypass/releases/download/v0.0.4/com.shivnath.swiggyjbbypass_0.0.4_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.swiggyjbbypass</code></td><td>0.0.4</td><td>Keeps Swiggy working normally on iOS 14.3.</td><td>Swiggy 5.0.7</td></tr>
+<tr><td><a href="https://github.com/MasterShivnath007/amazoncompat">AmazonCompat</a> (<a href="https://github.com/MasterShivnath007/amazoncompat/releases/download/v0.0.2-1/com.shivnath.amazoncompat_0.0.2-1_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.amazoncompat</code></td><td>0.0.2-1</td><td>Keeps Amazon India working normally on iOS 14.3.</td><td>Amazon India 21.18.0</td></tr>
+<tr><td><a href="https://github.com/MasterShivnath007/olacompat">OlaCompat</a> (<a href="https://github.com/MasterShivnath007/olacompat/releases/download/v0.0.1-1/com.shivnath.olacompat_0.0.1-1_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.olacompat</code></td><td>0.0.1-1</td><td>Keeps Ola working normally on iOS 14.3.</td><td>Ola 4.9.61</td></tr>
+<tr><td><a href="https://github.com/MasterShivnath007/phonepecompat">PhonePeCompat</a> (<a href="https://github.com/MasterShivnath007/phonepecompat/releases/download/v0.2.0/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.phonepecompat</code></td><td>0.2.0</td><td>Keeps PhonePe working normally on iOS 14.3, including after backgrounding the app.</td><td>PhonePe 5.7.00</td></tr>
+<tr><td><a href="https://github.com/MasterShivnath007/railonecompat">RailOneCompat</a> (<a href="https://github.com/MasterShivnath007/railonecompat/releases/download/v0.20.0/com.shivnath.railonecompat_0.20.0_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.railonecompat</code></td><td>0.20.0</td><td>Keeps RailOne working normally on iOS 14.3; its Runner binary needs a manual patch and re-sign.</td><td>RailOne 2.1.86</td></tr>
 </table>
-<p>All packages are rootful only (no <code>/var/jb</code>; not for rootless jailbreaks). Respring after installing.</p>
-<p>Projects: <a href="https://github.com/MasterShivnath007/phonepecompat">phonepecompat repo</a> (<a href="projects/PhonePe/">Pages preview</a>) · <a href="https://github.com/MasterShivnath007/railonecompat">railonecompat repo</a> (<a href="projects/RailOneCompat/">Pages preview</a>, includes the Runner patch helpers and <code>libRailOneCompat.dylib</code>).</p>
+<p>All packages are rootful only (no <code>/var/jb</code>; not for rootless jailbreaks). Respring after installing. Full READMEs are on the linked GitHub repos.</p>
 <p>Files: <a href="Packages">Packages</a> · <a href="Release">Release</a> · <a href="pool/">pool/</a></p>
 </body>
 </html>

@@ -49,21 +49,6 @@ MD5sum: 98d4d6ea93ddd047fcfe07749da734f0
 SHA1: c1bcf675f1aff9422a2e4463f1a2e16ebb2ff7b9
 SHA256: 5e64fe92be2fdeff451b2b3eead47cff40d4b7a6becfcfc1f8086c7810df58a8
 
-Package: com.shivnath.etmoneycompat
-Name: ETMoneyCompat
-Version: 0.0.1-1
-Architecture: iphoneos-arm
-Description: iOS 14 compatibility tweak for ET Money 5.3.31: drops the force-update notification that NetworkManager posts on HTTP 405/409 (so ForceUpdateView overlay is never created), blocks *ForceUpdate* presentation, spoofs bundle version 5.10.03/9999, and bypasses common jailbreak probes.
-Maintainer: Nightwind
-Author: Nightwind
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: pool/com.shivnath.etmoneycompat_0.0.1-1_iphoneos-arm.deb
-Size: 7932
-MD5sum: c56604fc752da148db5fb4299ad9e48a
-SHA1: 11d9a7d341d22d8a14415abc8486621b8c9f2488
-SHA256: c0eaa4699798ab24bf64c2f1618d0be1b4e0a8e8c2f4fb69fc82d8c72a0c6a2c
-
 Package: com.shivnath.phonepecompat
 Name: PhonePeCompat
 Version: 0.2.0
