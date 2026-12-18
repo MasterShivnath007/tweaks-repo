@@ -63,3 +63,33 @@ Size: 7932
 MD5sum: c56604fc752da148db5fb4299ad9e48a
 SHA1: 11d9a7d341d22d8a14415abc8486621b8c9f2488
 SHA256: c0eaa4699798ab24bf64c2f1618d0be1b4e0a8e8c2f4fb69fc82d8c72a0c6a2c
+
+Package: com.shivnath.phonepediag
+Name: PhonePeCompat
+Version: 0.2.0
+Architecture: iphoneos-arm
+Description: iOS 14 compatibility fix for PhonePe: dismisses the "App not supported" update alert, clears the TouchID/lock blur after minimize-restore, strips server HTML from home tiles, and spoofs version 26.1127.00 / build 26112703 / iOS 17.1.
+Maintainer: MasterShivnath007
+Author: MasterShivnath007
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: pool/com.shivnath.phonepediag_0.2.0_iphoneos-arm.deb
+Size: 9656
+MD5sum: 8645e5b48f2b1cdc6252627c304d9539
+SHA1: 2a845c7ab458fdd1ff43a2ee577c0ac6a8c6ac96
+SHA256: 87ccfc580855da0d74255347527613f4b70f64adfaabf9bc79b57ca00d0c10aa
+
+Package: com.user.warelay14.railonebypass
+Name: WARailOneBypass
+Version: 0.20.0
+Architecture: iphoneos-arm
+Description: RailOne (org.cris.aikyam) jailbreak-detection bypass for iOS 14.3: neutralises IOSSecuritySuite/AppProtectt/CYF/RJSniffer probes and dismisses the AppProtect gate. Also installs the libRailOneCompat libc++ shim for the patched Runner binary.
+Maintainer: MasterShivnath007
+Author: MasterShivnath007
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Filename: pool/com.user.warelay14.railonebypass_0.20.0_iphoneos-arm.deb
+Size: 21172
+MD5sum: 8c0fa187f2fba1be003bef1d1d6a0acb
+SHA1: 92470dfe87667025eff7ad8e3956ff30ba507c2d
+SHA256: d3605d2846bfda22a24e3ff7638e2062fc1c725efe5ea6f8691190d6deae4739
