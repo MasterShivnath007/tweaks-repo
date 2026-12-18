@@ -1,8 +1,10 @@
-Package: com.shivnath.phonepediag
+Package: com.shivnath.phonepecompat
 Name: PhonePeCompat
 Version: 0.2.0
 Architecture: iphoneos-arm
 Depends: firmware (>= 14.0), mobilesubstrate
+Conflicts: com.shivnath.phonepediag
+Replaces: com.shivnath.phonepediag
 Maintainer: MasterShivnath007
 Author: MasterShivnath007
 Section: Tweaks

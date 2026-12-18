@@ -64,7 +64,7 @@ MD5sum: c56604fc752da148db5fb4299ad9e48a
 SHA1: 11d9a7d341d22d8a14415abc8486621b8c9f2488
 SHA256: c0eaa4699798ab24bf64c2f1618d0be1b4e0a8e8c2f4fb69fc82d8c72a0c6a2c
 
-Package: com.shivnath.phonepediag
+Package: com.shivnath.phonepecompat
 Name: PhonePeCompat
 Version: 0.2.0
 Architecture: iphoneos-arm
@@ -73,25 +73,27 @@ Maintainer: MasterShivnath007
 Author: MasterShivnath007
 Section: Tweaks
 Depends: firmware (>= 14.0), mobilesubstrate
-Filename: pool/com.shivnath.phonepediag_0.2.0_iphoneos-arm.deb
-Size: 9656
-MD5sum: 8645e5b48f2b1cdc6252627c304d9539
-SHA1: 2a845c7ab458fdd1ff43a2ee577c0ac6a8c6ac96
-SHA256: 87ccfc580855da0d74255347527613f4b70f64adfaabf9bc79b57ca00d0c10aa
+Conflicts: com.shivnath.phonepediag
+Replaces: com.shivnath.phonepediag
+Filename: pool/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb
+Size: 9678
+MD5sum: c1308fad368786200310ab17117aae20
+SHA1: e7c6ad3d1203023098fd40f759d21a9c9a2aa845
+SHA256: 9af8f7634b5391e4314be7bdfc4ae9ff0059aa9c5b53385d3eebe679a96207bf
 
-Package: com.shivnath.railonebypass
-Name: WARailOneBypass
+Package: com.shivnath.railonecompat
+Name: RailOneCompat
 Version: 0.20.0
 Architecture: iphoneos-arm
-Description: RailOne (org.cris.aikyam) jailbreak-detection bypass for iOS 14.3: neutralises IOSSecuritySuite/AppProtectt/CYF/RJSniffer probes and dismisses the AppProtect gate. Also installs the libRailOneCompat libc++ shim for the patched Runner binary.
+Description: RailOne (org.cris.aikyam) iOS 14 jailbreak-detection compatibility fix: neutralises IOSSecuritySuite/AppProtectt/CYF/RJSniffer probes and dismisses the AppProtect gate. Also installs the libRailOneCompat libc++ shim for the patched Runner binary.
 Maintainer: MasterShivnath007
 Author: MasterShivnath007
 Section: Tweaks
 Depends: firmware (>= 14.0), mobilesubstrate
-Conflicts: com.user.warelay14.railonebypass
-Replaces: com.user.warelay14.railonebypass
-Filename: pool/com.shivnath.railonebypass_0.20.0_iphoneos-arm.deb
-Size: 20886
-MD5sum: d4f9f353ab85f3c1d34d8959167fecc7
-SHA1: a5e58b606ba50d3fc824867136d9cf6359b347c0
-SHA256: 71b35771ca86a9c75ab181494868dd1bd0edbc3ca3e6a68d03d922a0e477daa0
+Conflicts: com.user.warelay14.railonebypass, com.shivnath.railonebypass
+Replaces: com.user.warelay14.railonebypass, com.shivnath.railonebypass
+Filename: pool/com.shivnath.railonecompat_0.20.0_iphoneos-arm.deb
+Size: 20812
+MD5sum: b00d9dba86b705609909f719d0cc47c6
+SHA1: 7101e67b0aa32b2a2b73474f243db4197e7206a1
+SHA256: a71233d5857f4823fa893cf662fdb88f92c5b63bcd43a390368a468a4d753b67

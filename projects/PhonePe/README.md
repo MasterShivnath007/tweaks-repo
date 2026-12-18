@@ -1,8 +1,7 @@
-# PhonePeCompat 0.2.0 (`com.shivnath.phonepediag`)
+# PhonePeCompat 0.2.0 (`com.shivnath.phonepecompat`)
 
-iOS 14 compatibility fix for PhonePe on jailbroken iOS 14.3. Package id is kept
-as `com.shivnath.phonepediag` for upgrade continuity; the public name is now
-PhonePeCompat. **0.2.0 adds the minimize → restore lock/blur fix** and is a clean
+iOS 14 compatibility fix for PhonePe on jailbroken iOS 14.3. Package id is `com.shivnath.phonepecompat`; older `com.shivnath.phonepediag`
+installs are upgraded via `Conflicts` / `Replaces`. **0.2.0 adds the minimize → restore lock/blur fix** and is a clean
 release with all diagnostic logging removed.
 
 ## Features
@@ -31,8 +30,8 @@ included in this release; hardcoded device container paths were removed.
 - Add `https://mastershivnath007.github.io/tweaks-repo/` in Sileo/Zebra, install
   **PhonePeCompat**, respring, then relaunch PhonePe.
 
-Package: `com.shivnath.phonepediag` 0.2.0 —
-`com.shivnath.phonepediag_0.2.0_iphoneos-arm.deb`. Filter: `com.phonepe.PhonePeApp`.
+Package: `com.shivnath.phonepecompat` 0.2.0 —
+`com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb`. Filter: `com.phonepe.PhonePeApp`.
 
 ## Build from source
 
