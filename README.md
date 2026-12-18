@@ -27,8 +27,8 @@ All packages are rootful only (no `/var/jb`, not for rootless jailbreaks).
 
 Full source, build files and direct downloads:
 
-- [PhonePeCompat](projects/PhonePe/) — [`com.shivnath.phonepediag_0.2.0_iphoneos-arm.deb`](pool/com.shivnath.phonepediag_0.2.0_iphoneos-arm.deb)
-- [WARailOneBypass](projects/RailOne/) — [`com.user.warelay14.railonebypass_0.20.0_iphoneos-arm.deb`](pool/com.user.warelay14.railonebypass_0.20.0_iphoneos-arm.deb)
+- [PhonePeCompat](https://github.com/MasterShivnath007/phonepecompat) ([Pages preview](projects/PhonePe/)) — [`com.shivnath.phonepediag_0.2.0_iphoneos-arm.deb`](pool/com.shivnath.phonepediag_0.2.0_iphoneos-arm.deb)
+- [WARailOneBypass](https://github.com/MasterShivnath007/railonebypass) ([Pages preview](projects/RailOne/)) — [`com.user.warelay14.railonebypass_0.20.0_iphoneos-arm.deb`](pool/com.user.warelay14.railonebypass_0.20.0_iphoneos-arm.deb)
 
 ## Old per-tweak sources (still work)
 
