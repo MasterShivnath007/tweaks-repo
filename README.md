@@ -5,7 +5,7 @@ Single APT source for iOS 14 compatibility tweaks by **MasterShivnath007**
 
 ## Add in Sileo
 
-sileo://source/ `https://mastershivnath007.github.io/tweaks-repo/`
+`sileo://source/https://mastershivnath007.github.io/tweaks-repo/`
 
 or manually: Sileo -> Sources -> + -> `https://mastershivnath007.github.io/tweaks-repo/`
 (Zebra / Cydia: add the same URL as a source).
