@@ -76,6 +76,37 @@ Description: iOS 14 compatibility tweak for Amazon 21.18.0 (dynamic GOT slot loo
 Author: Nightwind
 Name: AmazonCompat
 
+Package: com.shivnath.amazoncompat
+Version: 0.0.5-1
+Architecture: iphoneos-arm
+Maintainer: Nightwind
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nightwind.amazoncompat
+Replaces: com.nightwind.amazoncompat
+Filename: pool/com.shivnath.amazoncompat_0.0.5-1_iphoneos-arm.deb
+Size: 12644
+MD5sum: f57f2a5c10287c0a18cdfa5cb8d1a01b
+SHA1: a031f6b000cbc25ad0bcc42a1e6148f8c45dbc9c
+SHA256: 7c6d4468d957d1a42173a1f5775ce50ea6a11ba6f389e8c7087aa989e09c60a3
+Section: Tweaks
+Description: iOS 14 compatibility tweak for Amazon 21.18.0 (dynamic GOT slot lookup for NULL weak-import repair + UK/IN bundle + spoofs)
+ AmazonCompat 0.0.5 adds an autonomous original-Info.plist restore daemon:
+ a LaunchDaemon (com.shivnath.amazoncompat.infoheal) runs every 3 seconds and
+ byte-restores the original IN/UK Info.plist if an installer rewrites it with a
+ patched MinimumOSVersion, so the app keeps launching on iOS 14.3 with no manual
+ re-install. Original IN and UK Info.plists ship inside the package.
+ .
+ Tweak: dynamic GOT slot lookup for NULL weak-import repair, version/iOS spoofs
+ (CFBundleShortVersionString 27.13.2, CFBundleVersion 9999, systemVersion 15.0)
+ and a narrow jailbreak-detection bypass. Filtered bundles: com.amazon.AmazonIN
+ and com.amazon.AmazonUK. Requires the app's original IPA (untouched binary).
+ .
+ Tested: Amazon India 21.18.0 (build 574585.0), iPhone 12 mini iOS 14.3 (18C66),
+ rootful Taurine, native 375x812pt @3x. UK bundle filtered but not independently
+ tested. Not tested on iOS 14.4.1+, rootless, or other Amazon bundle ids.
+Author: Nightwind
+Name: AmazonCompat
+
 Package: com.shivnath.olacompat
 Version: 0.0.1-1
 Architecture: iphoneos-arm
