@@ -6,12 +6,12 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: Unified Sileo/Zebra source for iOS 14 compatibility tweaks by MasterShivnath007: SwiggyJBBypass 0.0.4, AmazonCompat 0.0.2-1, OlaCompat 0.0.1-1, PhonePeCompat 0.2.0 and RailOneCompat 0.21.1 (auto-patching install). Rootful iphoneos-arm only.
-Date: Fri, 18 Dec 2026 17:49:14 UTC
+Date: Sun, 20 Dec 2026 06:02:46 UTC
 MD5Sum:
- eb7f9794e2c2cf15298a6d72541baab9 3377 Packages
- a84bdde38972fcaac64b2bd197ff4ca4 1337 Packages.gz
- 14cb1847df5ee9e619ef4af4310b24a7 1478 Packages.bz2
+ f37fa62b7fa724f852d687bdbf630e7a 7535 Packages
+ 88e56db2749ca894456e260b786814a4 2240 Packages.gz
+ 10689fd2a99f53d449f26fdf4dd79b0f 2528 Packages.bz2
 SHA256:
- 8c41de9e151ca8b8fffbf47cd66d038cc997ee8cb2a5e4217c3151058572ec85 3377 Packages
- 2e352b46597a4f9c5b4f12fab8fe3d13acb1fbee5d9f130ff4d3890c3247914d 1337 Packages.gz
- 14f3a004b296ad723e63425a22452c8b7f2f07a19184f5d84e7629ca03aadd45 1478 Packages.bz2
+ ba7c971ec26d197362ad42ce7b217246318e7eba070862011405ae56c2d90022 7535 Packages
+ 73ebb963545d523f8556613c2197868aa00dfc3d6674bac3db6d8848c2f4d217 2240 Packages.gz
+ 8c0fc32173b125968e9f14d7fcaaea330e7824f7be939fc140a912d5988ac092 2528 Packages.bz2

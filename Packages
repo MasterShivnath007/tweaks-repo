@@ -1,28 +1,8 @@
-Package: com.shivnath.swiggyjbbypass
-Name: SwiggyJBBypass
-Version: 0.0.4
-Architecture: iphoneos-arm
-Description: Swiggy 5.0.7 jailbreak-detection bypass (iOS 14 resume + update-banner fix)
-Maintainer: Nightwind
-Author: Nightwind
-Section: Tweaks
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.nightwind.swiggyjbbypass
-Replaces: com.nightwind.swiggyjbbypass
-Filename: pool/com.shivnath.swiggyjbbypass_0.0.4_iphoneos-arm.deb
-Size: 6602
-MD5sum: 3a1c2054571c0e28c0b3b9e6ba266abb
-SHA1: 76156ed6e77fe09472f4658977f35d913c263e0e
-SHA256: fd23d3982404cf433464798a6bf091ee019186234151f8deaedfd5b9c84bd3cc
-
 Package: com.shivnath.amazoncompat
-Name: AmazonCompat
 Version: 0.0.2-1
 Architecture: iphoneos-arm
-Description: iOS 14 compatibility tweak for Amazon India 21.18.0 (NULL weak-import slot repair + spoofs)
 Maintainer: Nightwind
-Author: Nightwind
-Section: Tweaks
+Installed-Size: 76
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.nightwind.amazoncompat
 Replaces: com.nightwind.amazoncompat
@@ -31,15 +11,76 @@ Size: 6130
 MD5sum: 594118f8e805d5f6d44e324dd56f4baf
 SHA1: bc79656656308c888b59710bc22e5d4839b8d9e3
 SHA256: 07857d53ce7454741cc82efb26e2eccda258efb51eb4140135b3ae5f77f422d1
+Section: Tweaks
+Description: iOS 14 compatibility tweak for Amazon India 21.18.0 (NULL weak-import slot repair + spoofs)
+ Tested configuration:
+ - Tweaked app: Amazon India com.amazon.AmazonIN, IPA version 21.18.0 (build 574585.0), original Apple-signed App Store IPA (untouched binary, FairPlay cryptid 1)
+ - Device: iPhone 12 mini (iPhone13,1), iOS 14.3 (18C66), jailbreak Taurine (rootful, no /var/jb)
+ - Tweak version: AmazonCompat 0.0.2
+ - Native resolution confirmed 375x812 pt @3x (nativeBounds 1080x2340, nativeScale 2.88)
+ - Spoofs active: CFBundleShortVersionString 27.13.2, CFBundleVersion 9999, UIDevice.systemVersion 15.0, operatingSystemVersionString "Version 15.0 (Build 19A346)"; JB probe paths + cydia/sileo/zbra/filza URLs return false/NO
+ Requires the app's original IPA (not any minOS-patched or re-signed repack).
+ May work on other iOS 14.x; untested. Not tested on other iOS versions or other Amazon bundle ids.
+Author: Nightwind
+Name: AmazonCompat
+
+Package: com.shivnath.amazoncompat
+Version: 0.0.3-1
+Architecture: iphoneos-arm
+Maintainer: Nightwind
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nightwind.amazoncompat
+Replaces: com.nightwind.amazoncompat
+Filename: pool/com.shivnath.amazoncompat_0.0.3-1_iphoneos-arm.deb
+Size: 6308
+MD5sum: a813834af8f049f5ffa2fbea48b4a5b5
+SHA1: 5698b3fa7f17712d9b5aca2d771c365074b29478
+SHA256: 59104cc9d92ebee1e18d3beb00f4f5d8b439b96bf8aa536f12ce65b9b34f897c
+Section: Tweaks
+Description: iOS 14 compatibility tweak for Amazon 21.18.0 (NULL weak-import slot repair + spoofs)
+ Tested configuration:
+ - Tweaked app: Amazon India com.amazon.AmazonIN, IPA version 21.18.0 (build 574585.0), original Apple-signed App Store IPA (untouched binary, FairPlay cryptid 1)
+ - Also filtered: Amazon UK com.amazon.AmazonUK (bundle ID verified; filter added, not independently tested)
+ - Device: iPhone 12 mini (iPhone13,1), iOS 14.3 (18C66), jailbreak Taurine (rootful, no /var/jb)
+ - Tweak version: AmazonCompat 0.0.3
+ - Native resolution confirmed 375x812 pt @3x (nativeBounds 1080x2340, nativeScale 2.88)
+ - Spoofs active: CFBundleShortVersionString 27.13.2, CFBundleVersion 9999, UIDevice.systemVersion 15.0, operatingSystemVersionString "Version 15.0 (Build 19A346)"; JB probe paths + cydia/sileo/zbra/filza URLs return false/NO
+ Requires the app's original IPA (not any minOS-patched or re-signed repack).
+ May work on other iOS 14.x; untested. Not tested on iOS 14.4.1 or other iOS versions, or other Amazon bundle ids beyond the two filtered above.
+Author: Nightwind
+Name: AmazonCompat
+
+Package: com.shivnath.amazoncompat
+Version: 0.0.4-1
+Architecture: iphoneos-arm
+Maintainer: Nightwind
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nightwind.amazoncompat
+Replaces: com.nightwind.amazoncompat
+Filename: pool/com.shivnath.amazoncompat_0.0.4-1_iphoneos-arm.deb
+Size: 7620
+MD5sum: 10ff161c089af407ff3cd15f42ef5f4e
+SHA1: f86665632e140755bccc8ea26d84d01f5d872bad
+SHA256: 2d69930aab3bff21caa5f6ab8be0362f4ae1adcc3a90c1e2af21df1f138dfce3
+Section: Tweaks
+Description: iOS 14 compatibility tweak for Amazon 21.18.0 (dynamic GOT slot lookup for NULL weak-import repair + UK bundle + spoofs)
+ Tested configuration:
+ - Tweaked app: Amazon India com.amazon.AmazonIN, IPA version 21.18.0 (build 574585.0), original Apple-signed App Store IPA (untouched binary, FairPlay cryptid 1)
+ - Also filtered: Amazon UK com.amazon.AmazonUK (bundle ID verified; filter added, not independently tested)
+ - Device: iPhone 12 mini (iPhone13,1), iOS 14.3 (18C66), jailbreak Taurine (rootful, no /var/jb)
+ - Tweak version: AmazonCompat 0.0.4
+ - Native resolution confirmed 375x812 pt @3x (nativeBounds 1080x2340, nativeScale 2.88)
+ - Spoofs active: CFBundleShortVersionString 27.13.2, CFBundleVersion 9999, UIDevice.systemVersion 15.0, operatingSystemVersionString "Version 15.0 (Build 19A346)"; JB probe paths + cydia/sileo/zbra/filza URLs return false/NO
+ Requires the app's original IPA (not any minOS-patched or re-signed repack).
+ May work on other iOS 14.x; untested. Not tested on iOS 14.4.1 or other iOS versions, or other Amazon bundle ids beyond the two filtered above.
+Author: Nightwind
+Name: AmazonCompat
 
 Package: com.shivnath.olacompat
-Name: OlaCompat
 Version: 0.0.1-1
 Architecture: iphoneos-arm
-Description: iOS 14 compatibility tweak for Ola 4.9.61 (TLS cert-pinning bypass + synthetic 200 for retired root probe + jailbreak bypass)
 Maintainer: Nightwind
-Author: Nightwind
-Section: Tweaks
+Installed-Size: 92
 Depends: mobilesubstrate (>= 0.9.5000)
 Conflicts: com.nightwind.olacompat
 Replaces: com.nightwind.olacompat
@@ -48,15 +89,16 @@ Size: 13238
 MD5sum: 98d4d6ea93ddd047fcfe07749da734f0
 SHA1: c1bcf675f1aff9422a2e4463f1a2e16ebb2ff7b9
 SHA256: 5e64fe92be2fdeff451b2b3eead47cff40d4b7a6becfcfc1f8086c7810df58a8
+Section: Tweaks
+Description: Ola 4.9.61 compatibility fix: TLS pinning bypass, synthetic 200 for retired root probe, jailbreak bypass. Tested on iPhone 12 mini iOS 14.3 (18C66) Taurine rootful, Ola 4.9.61 force-installed. Leave app/version spoofing OFF for Ola.
+Author: Nightwind
+Name: OlaCompat
 
 Package: com.shivnath.phonepecompat
-Name: PhonePeCompat
 Version: 0.2.0
 Architecture: iphoneos-arm
-Description: iOS 14 compatibility fix for PhonePe: dismisses the "App not supported" update alert, clears the TouchID/lock blur after minimize-restore, strips server HTML from home tiles, and spoofs version 26.1127.00 / build 26112703 / iOS 17.1.
 Maintainer: MasterShivnath007
-Author: MasterShivnath007
-Section: Tweaks
+Installed-Size: 172
 Depends: firmware (>= 14.0), mobilesubstrate
 Conflicts: com.shivnath.phonepediag
 Replaces: com.shivnath.phonepediag
@@ -65,15 +107,15 @@ Size: 9678
 MD5sum: c1308fad368786200310ab17117aae20
 SHA1: e7c6ad3d1203023098fd40f759d21a9c9a2aa845
 SHA256: 9af8f7634b5391e4314be7bdfc4ae9ff0059aa9c5b53385d3eebe679a96207bf
+Section: Tweaks
+Description: iOS 14 compatibility fix for PhonePe: dismisses the "App not supported" update alert, clears the TouchID/lock blur after minimize-restore, strips server HTML from home tiles, and spoofs version 26.1127.00 / build 26112703 / iOS 17.1.
+Author: MasterShivnath007
+Name: PhonePeCompat
 
 Package: com.shivnath.railonecompat
-Name: RailOneCompat
 Version: 0.21.1
 Architecture: iphoneos-arm
-Description: RailOne (org.cris.aikyam) iOS 14 jailbreak-detection compatibility fix: keeps RailOne working and patches/re-signs the app automatically on install.
-Maintainer: MasterShivnath007
-Author: MasterShivnath007
-Section: Tweaks
+Maintainer: local
 Depends: firmware (>= 14.0), mobilesubstrate
 Conflicts: com.user.warelay14.railonebypass, com.shivnath.railonebypass
 Replaces: com.user.warelay14.railonebypass, com.shivnath.railonebypass
@@ -82,3 +124,25 @@ Size: 24840
 MD5sum: 75d4c2142af2426fa98fd8edf20ab849
 SHA1: 4a0fe8ffff69355da2b33edad9247de641ca0aa5
 SHA256: b1977d6a8dfc413108caf9dcdef8167a34e633c6d4110d0904d589e8cc5ba17b
+Section: Tweaks
+Description: RailOne (org.cris.aikyam) iOS 14 jailbreak-detection compatibility fix (IOSSecuritySuite/AppProtectt/CYF/RJSniffer) + gate dismissal; postinst auto-patches and re-signs the Runner binary on install.
+Name: RailOneCompat
+
+Package: com.shivnath.swiggyjbbypass
+Version: 0.0.4
+Architecture: iphoneos-arm
+Maintainer: Nightwind
+Installed-Size: 76
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nightwind.swiggyjbbypass
+Replaces: com.nightwind.swiggyjbbypass
+Filename: pool/com.shivnath.swiggyjbbypass_0.0.4_iphoneos-arm.deb
+Size: 6602
+MD5sum: 3a1c2054571c0e28c0b3b9e6ba266abb
+SHA1: 76156ed6e77fe09472f4658977f35d913c263e0e
+SHA256: fd23d3982404cf433464798a6bf091ee019186234151f8deaedfd5b9c84bd3cc
+Section: Tweaks
+Description: Swiggy 5.0.7 jailbreak-detection bypass
+Author: Nightwind
+Name: SwiggyJBBypass
+
