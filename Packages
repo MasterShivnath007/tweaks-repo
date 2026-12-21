@@ -140,6 +140,16 @@ SHA1: e7c6ad3d1203023098fd40f759d21a9c9a2aa845
 SHA256: 9af8f7634b5391e4314be7bdfc4ae9ff0059aa9c5b53385d3eebe679a96207bf
 Section: Tweaks
 Description: iOS 14 compatibility fix for PhonePe: dismisses the "App not supported" update alert, clears the TouchID/lock blur after minimize-restore, strips server HTML from home tiles, and spoofs version 26.1127.00 / build 26112703 / iOS 17.1.
+ NOTE: PhonePeCompat alone is NOT enough on iOS 14.3 Taurine; PhonePe still shows a "jailbreak detected" screen. You also need Shadow (jailbreak-detection bypass) with per-app hooks enabled for PhonePe.
+ Full guide: PhonePe on iOS 14 (PhonePeCompat + Shadow)
+ 1. Add Sileo sources https://mastershivnath007.github.io/tweaks-repo/ and https://ios.jjolano.me
+ 2. Install/update PhonePeCompat 0.2.0 (com.shivnath.phonepecompat) and Shadow (me.jjolano.shadow)
+ 3. Settings -> Shadow -> Applications -> PhonePe (com.phonepe.PhonePeApp) -> enable, with all hooks on
+ 4. Make sure PhonePe is not blocked from tweak injection (if you use Choicy, allow injection for PhonePe)
+ 5. Respring, then reopen PhonePe
+ Keep A-Bypass disabled for PhonePe (does not work for PhonePe; missing license crashes it).
+ Troubleshooting: reinstall Shadow from https://ios.jjolano.me and respring; verify Shadow.dylib in /Library/MobileSubstrate/DynamicLibraries (and /usr/lib/TweakInject on TweakInject jailbreaks); confirm me.jjolano.shadow.plist includes com.phonepe.PhonePeApp (App_Enabled=true, Global_Enabled=false).
+ Tested: PhonePe 5.7.00 (build 1002), PhonePeCompat 0.2.0, Shadow 3.7.6, iPhone 12 mini, iOS 14.3 (18C66), Taurine rootful. Rootful only.
 Author: MasterShivnath007
 Name: PhonePeCompat
 

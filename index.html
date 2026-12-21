@@ -24,10 +24,44 @@
 <tr><td><a href="https://github.com/MasterShivnath007/swiggyjbbypass">SwiggyJBBypass</a> (<a href="https://github.com/MasterShivnath007/swiggyjbbypass/releases/download/v0.0.4/com.shivnath.swiggyjbbypass_0.0.4_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.swiggyjbbypass</code></td><td>0.0.4</td><td>Keeps Swiggy working normally on iOS 14.3.</td><td>Swiggy 5.0.7</td></tr>
 <tr><td><a href="https://github.com/MasterShivnath007/amazoncompat">AmazonCompat</a> (<a href="https://github.com/MasterShivnath007/amazoncompat/releases/download/v0.0.2-1/com.shivnath.amazoncompat_0.0.2-1_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.amazoncompat</code></td><td>0.0.2-1</td><td>Keeps Amazon India working normally on iOS 14.3.</td><td>Amazon India 21.18.0</td></tr>
 <tr><td><a href="https://github.com/MasterShivnath007/olacompat">OlaCompat</a> (<a href="https://github.com/MasterShivnath007/olacompat/releases/download/v0.0.1-1/com.shivnath.olacompat_0.0.1-1_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.olacompat</code></td><td>0.0.1-1</td><td>Keeps Ola working normally on iOS 14.3.</td><td>Ola 4.9.61</td></tr>
-<tr><td><a href="https://github.com/MasterShivnath007/phonepecompat">PhonePeCompat</a> (<a href="https://github.com/MasterShivnath007/phonepecompat/releases/download/v0.2.0/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.phonepecompat</code></td><td>0.2.0</td><td>Keeps PhonePe working normally on iOS 14.3, including after backgrounding the app.</td><td>PhonePe 5.7.00</td></tr>
+<tr><td><a href="https://github.com/MasterShivnath007/phonepecompat">PhonePeCompat</a> (<a href="https://github.com/MasterShivnath007/phonepecompat/releases/download/v0.2.0/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.phonepecompat</code></td><td>0.2.0</td><td>Keeps PhonePe working normally on iOS 14.3, including after backgrounding the app. <strong>Requires Shadow for the jailbreak bypass — see the <a href="#phonepe-guide">PhonePe guide</a> below.</strong></td><td>PhonePe 5.7.00</td></tr>
 <tr><td><a href="https://github.com/MasterShivnath007/railonecompat">RailOneCompat</a> (<a href="https://github.com/MasterShivnath007/railonecompat/releases/download/v0.21.1/com.shivnath.railonecompat_0.21.1_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.railonecompat</code></td><td>0.21.1</td><td>Keeps RailOne working normally on iOS 14.3; patches and re-signs the app automatically on install.</td><td>RailOne 2.1.86</td></tr>
 </table>
 <p>All packages are rootful only (no <code>/var/jb</code>; not for rootless jailbreaks). Respring after installing. Full READMEs are on the linked GitHub repos.</p>
+<h2 id="phonepe-guide">PhonePe on iOS 14 (PhonePeCompat + Shadow — full guide)</h2>
+<p><strong>PhonePeCompat 0.2.0 alone is NOT enough.</strong> On iOS 14.3 Taurine, PhonePe (<code>com.phonepe.PhonePeApp</code>) still shows a full-screen <strong>"jailbreak detected"</strong> warning. The working fix is <strong>PhonePeCompat 0.2.0 + Shadow</strong> (jailbreak-detection bypass, package <code>me.jjolano.shadow</code>) with per-app hooks enabled for PhonePe.</p>
+<p>Tested: PhonePe <strong>5.7.00</strong> (build 1002), PhonePeCompat 0.2.0, Shadow 3.7.6, iPhone 12 mini, iOS 14.3 (18C66), Taurine (rootful). Rootful only — not for rootless jailbreaks. Not tested on other iOS versions, other PhonePe builds, or rootless.</p>
+<h3>Requirements</h3>
+<ul>
+<li>Rootful jailbreak with MobileSubstrate (e.g. Taurine, iOS 14.3, <code>iphoneos-arm</code>).</li>
+<li>This source: <code>https://mastershivnath007.github.io/tweaks-repo/</code> → PhonePeCompat 0.2.0.</li>
+<li><strong>Shadow</strong> from the official repo <code>https://ios.jjolano.me</code> (or the latest Shadow GitHub release). Do not sideload Shadow from random/unknown repos.</li>
+<li><strong>Keep A-Bypass disabled for PhonePe</strong> (it does not work for PhonePe; with its license missing it crashes PhonePe at launch). Do not enable A-Bypass for PhonePe.</li>
+</ul>
+<h3>Steps (noob-friendly)</h3>
+<ol>
+<li>Add both sources in Sileo: <strong>Sources → +</strong> → <code>https://mastershivnath007.github.io/tweaks-repo/</code> and <code>https://ios.jjolano.me</code>. Refresh.</li>
+<li>Install or update <strong>PhonePeCompat</strong> (<code>com.shivnath.phonepecompat</code>) to <strong>0.2.0</strong>.</li>
+<li>Install or update <strong>Shadow</strong> (<code>me.jjolano.shadow</code>).</li>
+<li>Open <strong>Settings → Shadow → Applications → PhonePe</strong> → turn PhonePe <strong>on</strong>, and enable <strong>all hooks</strong> (filesystem, URL schemes, environment variables, dynamic libraries, DeviceCheck).</li>
+<li>Make sure PhonePe is <strong>not blocked from tweak injection</strong>: if you use Choicy, allow tweak injection for PhonePe (or turn Choicy off for PhonePe). Shadow and PhonePeCompat must both be injected into PhonePe.</li>
+<li><strong>Respring</strong> the device.</li>
+<li>Open <strong>PhonePe</strong>. The "jailbreak detected" screen should be gone and the app should work normally, including after backgrounding.</li>
+</ol>
+<h3>Working configuration (verified on device)</h3>
+<ul>
+<li><code>Shadow.dylib</code> is loaded into PhonePe; <code>/var/mobile/Library/Preferences/me.jjolano.shadow.plist</code> contains <code>com.phonepe.PhonePeApp</code> with <code>App_Enabled=true</code> and hooks on (<code>Hook_Filesystem</code>, <code>Hook_URLScheme</code>, <code>Hook_EnvVars</code>, <code>Hook_DynamicLibraries</code>, <code>Hook_DeviceCheck</code>); <code>Global_Enabled=false</code>, so only the apps you list in Shadow are affected.</li>
+<li>PhonePeCompat 0.2.0 installed; its filter targets <code>com.phonepe.PhonePeApp</code>.</li>
+<li>A-Bypass disabled for PhonePe.</li>
+</ul>
+<h3>Troubleshooting</h3>
+<ul>
+<li><strong>Shadow missing / not loading:</strong> reinstall Shadow from <code>https://ios.jjolano.me</code> and respring. Verify <code>/Library/MobileSubstrate/DynamicLibraries/Shadow.dylib</code> exists (with <code>Shadow.plist</code> next to it); on TweakInject jailbreaks also check <code>/usr/lib/TweakInject/Shadow.dylib</code>. A <code>.disabled</code> suffix on the file means it is not loading.</li>
+<li><strong>Still "jailbreak detected":</strong> open Settings → Shadow → Applications → PhonePe and confirm it is enabled with all hooks; toggle PhonePe off/on, respring, and reopen PhonePe (force-close it from the app switcher first). Check with Filza that <code>me.jjolano.shadow.plist</code> includes <code>com.phonepe.PhonePeApp</code>.</li>
+<li><strong>PhonePe crashes at launch:</strong> A-Bypass is enabled for PhonePe — disable it for PhonePe (or uninstall A-Bypass), respring, reopen PhonePe.</li>
+<li><strong>Tweaks don't seem to inject:</strong> Choicy (or another injection blocker) may be blocking tweak injection into PhonePe — allow injection for PhonePe.</li>
+<li><strong>Old package:</strong> make sure you installed PhonePeCompat 0.2.0 from this source, not an old PhonePeDiag build.</li>
+</ul>
 <p>Files: <a href="Packages">Packages</a> · <a href="Release">Release</a> · <a href="pool/">pool/</a></p>
 </body>
 </html>
