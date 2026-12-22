@@ -18,7 +18,7 @@ or manually: Sileo -> Sources -> + -> `https://mastershivnath007.github.io/tweak
 | [AmazonCompat](https://github.com/MasterShivnath007/amazoncompat) ([deb](https://github.com/MasterShivnath007/amazoncompat/releases/download/v0.0.2-1/com.shivnath.amazoncompat_0.0.2-1_iphoneos-arm.deb)) | `com.shivnath.amazoncompat` | 0.0.2-1 | Keeps Amazon India working normally on iOS 14.3. | Amazon India 21.18.0 |
 | [OlaCompat](https://github.com/MasterShivnath007/olacompat) ([deb](https://github.com/MasterShivnath007/olacompat/releases/download/v0.0.1-1/com.shivnath.olacompat_0.0.1-1_iphoneos-arm.deb)) | `com.shivnath.olacompat` | 0.0.1-1 | Keeps Ola working normally on iOS 14.3. | Ola 4.9.61 |
 | [PhonePeCompat](https://github.com/MasterShivnath007/phonepecompat) ([deb](https://github.com/MasterShivnath007/phonepecompat/releases/download/v0.2.0/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb)) | `com.shivnath.phonepecompat` | 0.2.0 | Keeps PhonePe working normally on iOS 14.3, including after backgrounding the app. **Requires Shadow for the jailbreak bypass — see the PhonePe guide below.** | PhonePe 5.7.00 |
-| [RailOneCompat](https://github.com/MasterShivnath007/railonecompat) ([deb](https://github.com/MasterShivnath007/railonecompat/releases/download/v0.22.1/com.shivnath.railonecompat_0.22.1_iphoneos-arm.deb)) | `com.shivnath.railonecompat` | 0.22.1 | Fixes RailOne automatically on install: patches `Runner` (adds the compat library load command, fixes ordinals), applies the FairPlay encrypted-page workaround and re-signs with the original entitlements. **Tweak alone is enough — see the [RailOne guide](#railone-guide).** | RailOne 2.1.86 |
+| [RailOneCompat](https://github.com/MasterShivnath007/railonecompat) ([deb](https://github.com/MasterShivnath007/railonecompat/releases/download/v0.22.9/com.shivnath.railonecompat_0.22.9_iphoneos-arm.deb)) | `com.shivnath.railonecompat` | 0.22.9 | Fixes RailOne automatically on install: patches `Runner` (adds the compat library load command, fixes ordinals), applies the FairPlay encrypted-page workaround and re-signs with the original entitlements. **Tweak alone is enough — see the [RailOne guide](#railone-guide).** | RailOne 2.1.86 |
 
 All packages are rootful only (no `/var/jb`, not for rootless jailbreaks).
 Respring after installing. Full READMEs are on each linked GitHub repo.
@@ -88,9 +88,9 @@ rootless.
 - **Old package:** make sure you installed PhonePeCompat 0.2.0 from this source,
   not an old PhonePeDiag build.
 
-## RailOne on iOS 14 (RailOneCompat 0.22.1 — full guide)
+## RailOne on iOS 14 (RailOneCompat 0.22.9 — full guide)
 
-**Installing RailOneCompat 0.22.1 alone is enough.** RailOne (`org.cris.aikyam`)
+**Installing RailOneCompat 0.22.9 alone is enough.** RailOne (`org.cris.aikyam`)
 must already be installed. On install the package's postinst locates
 `Runner.app/Runner`, backs up the original once, and fixes it automatically:
 
@@ -102,14 +102,14 @@ must already be installed. On install the package's postinst locates
 - re-signs the result with the original entitlements and installs it preserving
   owner/mode.
 
-Tested: RailOne **2.1.86** (original Apple-signed iOS IPA), RailOneCompat 0.22.1,
+Tested: RailOne **2.1.86** (original Apple-signed iOS IPA), RailOneCompat 0.22.9,
 iPhone 12 mini, iOS 14.3 (18C66), Taurine (rootful). Rootful only.
 
 ### Steps (noob-friendly)
 
 1. Install RailOne (`org.cris.aikyam`) first and make sure the app is present
    (real install record from its IPA — see its README).
-2. Add this source in Sileo and install/update **RailOneCompat** to **0.22.1**.
+2. Add this source in Sileo and install/update **RailOneCompat** to **0.22.9**.
 3. **Do NOT add any RailOne entries in 3DAppVersionSpoofer, Shadow, or
    !ABypass** (and do not enable A-Bypass for RailOne). No per-app bypass
    configuration is needed — the tweak and its install-time fix handle it.
@@ -117,7 +117,7 @@ iPhone 12 mini, iOS 14.3 (18C66), Taurine (rootful). Rootful only.
 
 ### Troubleshooting
 
-- **App still crashes at launch:** reinstall RailOneCompat 0.22.1 (this re-runs
+- **App still crashes at launch:** reinstall RailOneCompat 0.22.9 (this re-runs
   the postinst) and check `/var/mobile/Library/Logs/RailOneCompat.log`. The
   original binary is backed up at `/var/root/railonecompat-backups/Runner.orig`;
   the bundled plaintext page is at

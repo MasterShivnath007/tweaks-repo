@@ -25,7 +25,7 @@
 <tr><td><a href="https://github.com/MasterShivnath007/amazoncompat">AmazonCompat</a> (<a href="https://github.com/MasterShivnath007/amazoncompat/releases/download/v0.0.2-1/com.shivnath.amazoncompat_0.0.2-1_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.amazoncompat</code></td><td>0.0.2-1</td><td>Keeps Amazon India working normally on iOS 14.3.</td><td>Amazon India 21.18.0</td></tr>
 <tr><td><a href="https://github.com/MasterShivnath007/olacompat">OlaCompat</a> (<a href="https://github.com/MasterShivnath007/olacompat/releases/download/v0.0.1-1/com.shivnath.olacompat_0.0.1-1_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.olacompat</code></td><td>0.0.1-1</td><td>Keeps Ola working normally on iOS 14.3.</td><td>Ola 4.9.61</td></tr>
 <tr><td><a href="https://github.com/MasterShivnath007/phonepecompat">PhonePeCompat</a> (<a href="https://github.com/MasterShivnath007/phonepecompat/releases/download/v0.2.0/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.phonepecompat</code></td><td>0.2.0</td><td>Keeps PhonePe working normally on iOS 14.3, including after backgrounding the app. <strong>Requires Shadow for the jailbreak bypass — see the <a href="#phonepe-guide">PhonePe guide</a> below.</strong></td><td>PhonePe 5.7.00</td></tr>
-<tr><td><a href="https://github.com/MasterShivnath007/railonecompat">RailOneCompat</a> (<a href="https://github.com/MasterShivnath007/railonecompat/releases/download/v0.22.1/com.shivnath.railonecompat_0.22.1_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.railonecompat</code></td><td>0.22.1</td><td>Fixes RailOne automatically on install: patches <code>Runner</code>, applies the FairPlay encrypted-page workaround and re-signs with the original entitlements. <strong>Tweak alone is enough — see the <a href="#railone-guide">RailOne guide</a>.</strong></td><td>RailOne 2.1.86</td></tr>
+<tr><td><a href="https://github.com/MasterShivnath007/railonecompat">RailOneCompat</a> (<a href="https://github.com/MasterShivnath007/railonecompat/releases/download/v0.22.9/com.shivnath.railonecompat_0.22.9_iphoneos-arm.deb">deb</a>)</td><td><code>com.shivnath.railonecompat</code></td><td>0.22.9</td><td>Fixes RailOne automatically on install: patches <code>Runner</code>, applies the FairPlay encrypted-page workaround and re-signs with the original entitlements. <strong>Tweak alone is enough — see the <a href="#railone-guide">RailOne guide</a>.</strong></td><td>RailOne 2.1.86</td></tr>
 </table>
 <p>All packages are rootful only (no <code>/var/jb</code>; not for rootless jailbreaks). Respring after installing. Full READMEs are on the linked GitHub repos.</p>
 <h2 id="phonepe-guide">PhonePe on iOS 14 (PhonePeCompat + Shadow — full guide)</h2>
@@ -62,9 +62,9 @@
 <li><strong>Tweaks don't seem to inject:</strong> Choicy (or another injection blocker) may be blocking tweak injection into PhonePe — allow injection for PhonePe.</li>
 <li><strong>Old package:</strong> make sure you installed PhonePeCompat 0.2.0 from this source, not an old PhonePeDiag build.</li>
 </ul>
-<h2 id="railone-guide">RailOne on iOS 14 (RailOneCompat 0.22.1 — full guide)</h2>
-<p><strong>Installing RailOneCompat 0.22.1 alone is enough.</strong> RailOne (<code>org.cris.aikyam</code>) must already be installed. On install its postinst locates <code>Runner.app/Runner</code>, backs up the original once, patches it (adds the <code>libRailOneCompat</code> load command, fixes two chained-fixup ordinals), applies the FairPlay encrypted-page workaround (<code>cryptid=0</code> + restores the plaintext 4 KB page at <code>0x18000</code>), and re-signs it with the original entitlements.</p>
-<p>Tested: RailOne <strong>2.1.86</strong> (original Apple-signed iOS IPA), RailOneCompat 0.22.1, iPhone 12 mini, iOS 14.3 (18C66), Taurine (rootful). Rootful only.</p>
+<h2 id="railone-guide">RailOne on iOS 14 (RailOneCompat 0.22.9 — full guide)</h2>
+<p><strong>Installing RailOneCompat 0.22.9 alone is enough.</strong> RailOne (<code>org.cris.aikyam</code>) must already be installed. On install its postinst locates <code>Runner.app/Runner</code>, backs up the original once, patches it (adds the <code>libRailOneCompat</code> load command, fixes two chained-fixup ordinals), applies the FairPlay encrypted-page workaround (<code>cryptid=0</code> + restores the plaintext 4 KB page at <code>0x18000</code>), and re-signs it with the original entitlements.</p>
+<p>Tested: RailOne <strong>2.1.86</strong> (original Apple-signed iOS IPA), RailOneCompat 0.22.9, iPhone 12 mini, iOS 14.3 (18C66), Taurine (rootful). Rootful only.</p>
 <h3>Steps (noob-friendly)</h3>
 <ol>
 <li>Install RailOne (<code>org.cris.aikyam</code>) first so the app is present.</li>
@@ -74,7 +74,7 @@
 </ol>
 <h3>Troubleshooting</h3>
 <ul>
-<li><strong>App still crashes at launch:</strong> reinstall RailOneCompat 0.22.1 to re-run the postinst and check <code>/var/mobile/Library/Logs/RailOneCompat.log</code>. Original backup: <code>/var/root/railonecompat-backups/Runner.orig</code>; bundled page: <code>/usr/share/railonecompat/railone_page_0x18000.bin</code>.</li>
+<li><strong>App still crashes at launch:</strong> reinstall RailOneCompat 0.22.9 to re-run the postinst and check <code>/var/mobile/Library/Logs/RailOneCompat.log</code>. Original backup: <code>/var/root/railonecompat-backups/Runner.orig</code>; bundled page: <code>/usr/share/railonecompat/railone_page_0x18000.bin</code>.</li>
 <li><strong>Old version installed:</strong> 0.22.1 or newer is required for the automatic FairPlay/page fix; 0.21.x only added the load command.</li>
 </ul>
 <p>Files: <a href="Packages">Packages</a> · <a href="Release">Release</a> · <a href="pool/">pool/</a></p>
