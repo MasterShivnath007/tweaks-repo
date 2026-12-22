@@ -154,19 +154,19 @@ Author: MasterShivnath007
 Name: PhonePeCompat
 
 Package: com.shivnath.railonecompat
-Version: 0.21.1
+Version: 0.22.0
 Architecture: iphoneos-arm
 Maintainer: local
 Depends: firmware (>= 14.0), mobilesubstrate
 Conflicts: com.user.warelay14.railonebypass, com.shivnath.railonebypass
 Replaces: com.user.warelay14.railonebypass, com.shivnath.railonebypass
-Filename: pool/com.shivnath.railonecompat_0.21.1_iphoneos-arm.deb
-Size: 24840
-MD5sum: 75d4c2142af2426fa98fd8edf20ab849
-SHA1: 4a0fe8ffff69355da2b33edad9247de641ca0aa5
-SHA256: b1977d6a8dfc413108caf9dcdef8167a34e633c6d4110d0904d589e8cc5ba17b
+Filename: pool/com.shivnath.railonecompat_0.22.0_iphoneos-arm.deb
+Size: 26808
+MD5sum: 17db270c3bf6a762f0b5ee0b1ccb6661
+SHA1: 4acf09e6ec708f07a79068b52c5aad033c16dae1
+SHA256: 01af616845d55e254aaa8b2def6989c920db19d2901f9d3ce295fe8ef3995ff2
 Section: Tweaks
-Description: RailOne (org.cris.aikyam) iOS 14 jailbreak-detection compatibility fix (IOSSecuritySuite/AppProtectt/CYF/RJSniffer) + gate dismissal; postinst auto-patches and re-signs the Runner binary on install.
+Description: RailOne (org.cris.aikyam) iOS 14 jailbreak-detection compatibility fix (IOSSecuritySuite/AppProtectt/CYF/RJSniffer) + gate dismissal. Full automatic fix: postinst patches Runner (adds libRailOneCompat load command, fixes chained-fixup ordinals), applies the FairPlay encrypted-page workaround (sets cryptid=0 and restores the plaintext 0x18000 page), and re-signs with the original entitlements on install. Install tweak alone, then launch RailOne.
 Name: RailOneCompat
 
 Package: com.shivnath.swiggyjbbypass
@@ -186,4 +186,3 @@ Section: Tweaks
 Description: Swiggy 5.0.7 jailbreak-detection bypass
 Author: Nightwind
 Name: SwiggyJBBypass
-
