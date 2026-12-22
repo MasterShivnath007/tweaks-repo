@@ -154,17 +154,17 @@ Author: MasterShivnath007
 Name: PhonePeCompat
 
 Package: com.shivnath.railonecompat
-Version: 0.22.0
+Version: 0.22.1
 Architecture: iphoneos-arm
 Maintainer: local
 Depends: firmware (>= 14.0), mobilesubstrate
 Conflicts: com.user.warelay14.railonebypass, com.shivnath.railonebypass
 Replaces: com.user.warelay14.railonebypass, com.shivnath.railonebypass
-Filename: pool/com.shivnath.railonecompat_0.22.0_iphoneos-arm.deb
-Size: 26808
-MD5sum: 17db270c3bf6a762f0b5ee0b1ccb6661
-SHA1: 4acf09e6ec708f07a79068b52c5aad033c16dae1
-SHA256: 01af616845d55e254aaa8b2def6989c920db19d2901f9d3ce295fe8ef3995ff2
+Filename: pool/com.shivnath.railonecompat_0.22.1_iphoneos-arm.deb
+Size: 27048
+MD5sum: 687bda192133f416b9dfe04e4a61f2ce
+SHA1: 122fce60668486790a1387f3e566458d986ac7f0
+SHA256: d499a04647b1381f5c0272568ddcc5e54c6fc0d8793bce403e8ec0531556cdfd
 Section: Tweaks
 Description: RailOne (org.cris.aikyam) iOS 14 jailbreak-detection compatibility fix (IOSSecuritySuite/AppProtectt/CYF/RJSniffer) + gate dismissal. Full automatic fix: postinst patches Runner (adds libRailOneCompat load command, fixes chained-fixup ordinals), applies the FairPlay encrypted-page workaround (sets cryptid=0 and restores the plaintext 0x18000 page), and re-signs with the original entitlements on install. Install tweak alone, then launch RailOne.
 Name: RailOneCompat
