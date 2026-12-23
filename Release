@@ -5,13 +5,13 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
-Description: Unified Sileo/Zebra source for iOS 14 compatibility tweaks by MasterShivnath007: SwiggyJBBypass 0.0.4, AmazonCompat 0.0.5-1 (automatic original-Info restore daemon), OlaCompat 0.0.1-1, PhonePeCompat 0.2.0 and RailOneCompat 0.22.9 (auto-patching install). Rootful iphoneos-arm only.
-Date: Tue, 22 Dec 2026 07:46:36 UTC
+Description: Unified Sileo/Zebra source for iOS 14 compatibility tweaks by MasterShivnath007: SwiggyJBBypass 0.0.4, AmazonCompat 0.0.5-1 (automatic original-Info restore daemon), OlaCompat 0.0.1-1, PhonePeCompat 0.2.0, RailOneCompat 0.22.9 (auto-patching install) and WAMsgFix 1.0.3 (fork of 551UK/WAMsgFix; WhatsApp 25.1.80 stuck one-tick fix + send-queue watchdog). Rootful iphoneos-arm only.
+Date: Wed, 23 Dec 2026 07:55:38 UTC
 MD5Sum:
- 3f63f8b8f3cd71d1641e0424d94fac92 10606 Packages
- a9962d59a36a75999d8116e85cbaeb38 3316 Packages.gz
- a22846cb6a5719661d8f164802039f7c 3615 Packages.bz2
+ 6bbcd2ea0747d98e5c3f37580ac717bb 12024 Packages
+ 1f273b8295ec50760ee268e8e1ec5af9 3952 Packages.gz
+ c6020f08445f9bbe0e2333d65c5a4418 4226 Packages.bz2
 SHA256:
- d7fe6b78b323946afd4af7c271a9df020e308daa417629663dc3bb0ed3476871 10606 Packages
- 8549d46355fb5144eb4e03d60b8e1f345738bf9a89760c7b60b5d43391d24d30 3316 Packages.gz
- f098b723dcc512719d4ba4dc53cc68e96e7ab88ad4732e1cc8ace329d04f5bb2 3615 Packages.bz2
+ f5e3ecf4b241b7000a914f173be812e1ebe654c9bb6debd4f9cb061e58c70930 12024 Packages
+ cb1e21ca28d0afa65d74a4bd69520a28867d8afe20ab8a560291f7ceca3e67b6 3952 Packages.gz
+ 7348cea6f76ba0e80ad9be1b92c30ceaef7d1044382c629454c1ece76e03d41e 4226 Packages.bz2

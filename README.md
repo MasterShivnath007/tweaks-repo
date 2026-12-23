@@ -19,6 +19,7 @@ or manually: Sileo -> Sources -> + -> `https://mastershivnath007.github.io/tweak
 | [OlaCompat](https://github.com/MasterShivnath007/olacompat) ([deb](https://github.com/MasterShivnath007/olacompat/releases/download/v0.0.1-1/com.shivnath.olacompat_0.0.1-1_iphoneos-arm.deb)) | `com.shivnath.olacompat` | 0.0.1-1 | Keeps Ola working normally on iOS 14.3. | Ola 4.9.61 |
 | [PhonePeCompat](https://github.com/MasterShivnath007/phonepecompat) ([deb](https://github.com/MasterShivnath007/phonepecompat/releases/download/v0.2.0/com.shivnath.phonepecompat_0.2.0_iphoneos-arm.deb)) | `com.shivnath.phonepecompat` | 0.2.0 | Keeps PhonePe working normally on iOS 14.3, including after backgrounding the app. **Requires Shadow for the jailbreak bypass — see the PhonePe guide below.** | PhonePe 5.7.00 |
 | [RailOneCompat](https://github.com/MasterShivnath007/railonecompat) ([deb](https://github.com/MasterShivnath007/railonecompat/releases/download/v0.22.9/com.shivnath.railonecompat_0.22.9_iphoneos-arm.deb)) | `com.shivnath.railonecompat` | 0.22.9 | Fixes RailOne automatically on install: patches `Runner` (adds the compat library load command, fixes ordinals), applies the FairPlay encrypted-page workaround and re-signs with the original entitlements. **Tweak alone is enough — see the [RailOne guide](#railone-guide).** | RailOne 2.1.86 |
+| [WAMsgFix](https://github.com/MasterShivnath007/WAMsgFix) ([deb](https://github.com/MasterShivnath007/WAMsgFix/releases/download/v1.0.3/WAMsgFix_1.0.3_rootful.deb)) | `uk.551.wamsgfix` | 1.0.3 | Fork of 551UK/WAMsgFix 1.0.1: fixes ordinary WhatsApp 25.1.80 messages stuck on one grey tick (reporting-token version clamp `>=2`, AB key 8860) and extends coverage to app extensions (files/images/videos); 1.0.3 adds a send-queue watchdog. | WhatsApp 25.1.80 (686433971) |
 
 All packages are rootful only (no `/var/jb`, not for rootless jailbreaks).
 Respring after installing. Full READMEs are on each linked GitHub repo.
@@ -127,6 +128,29 @@ iPhone 12 mini, iOS 14.3 (18C66), Taurine (rootful). Rootful only.
   manual binary edits.
 - **Don't mix with other RailOne bypass tweaks** (RailOneBypass /
   WARailOneBypass conflicts are declared by the package).
+
+## WAMsgFix 1.0.3 (fork of 551UK/WAMsgFix 1.0.1)
+
+Fixes ordinary WhatsApp messages stuck on one grey tick in **WhatsApp Messenger
+25.1.80** (build 686433971). The 8860 (`rt_sender_reporting_token_version`) clamp
+to `>= 2` is unchanged from upstream; this fork adds app-extension coverage
+(files, images, videos), longer bounded install retries and a 1.0.3 send-queue
+watchdog. Rootful deb only in this source; the rootless deb, release notes and
+MIT license/attribution are on the [fork release page](https://github.com/MasterShivnath007/WAMsgFix/releases/tag/v1.0.3).
+
+Tested: WhatsApp 25.1.80, iPhone 12 mini, iOS 14.3 (18C66), Taurine (rootful);
+text, link, screenshot, small file and video.
+
+Limits: WhatsApp Web companion login stays ~1/10 intermittent and is **not**
+fixed by this tweak; after a failed scan force-quit and relaunch WhatsApp before
+rescanning. The watchdog tracks only live enqueues while armed (persisted queue
+state from before launch is not counted), fires only in the foreground, and
+messages already stuck before install must be resent.
+
+Install: add this source in Sileo and install/update **WAMsgFix**
+(`uk.551.wamsgfix`) to **1.0.3** (or download the
+[rootful deb](https://github.com/MasterShivnath007/WAMsgFix/releases/download/v1.0.3/WAMsgFix_1.0.3_rootful.deb)). Respring or fully close and reopen WhatsApp, then resend
+stuck messages.
 
 ## Source files
 

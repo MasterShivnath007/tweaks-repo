@@ -186,3 +186,23 @@ Section: Tweaks
 Description: Swiggy 5.0.7 jailbreak-detection bypass
 Author: Nightwind
 Name: SwiggyJBBypass
+
+Package: uk.551.wamsgfix
+Version: 1.0.3
+Architecture: iphoneos-arm
+Maintainer: MasterShivnath007
+Depends: mobilesubstrate, firmware (>= 12.0)
+Conflicts: uk.551.watextcompat, uk.551.wareporttoken, uk.551.watokenfix
+Filename: pool/uk.551.wamsgfix_1.0.3_iphoneos-arm.deb
+Size: 5984
+MD5sum: 990cf31f65ef309bad74ec3bf2732453
+SHA1: 6548930e1457224c1aa01a9d540e397e22c9b872
+SHA256: e962bb2dc86b886cb185a0d54339c5dfb32e9ca829130cb735dcc6ae0831b245
+Section: Tweaks
+Description: WAMsgFix 1.0.3 fork (of 551UK/WAMsgFix 1.0.1): fixes ordinary WhatsApp messages stuck on one tick in WhatsApp Messenger 25.1.80 by raising the reporting-token version (AB key 8860) to >=2, extended to main + app extensions (ServiceExtension etc.; fixes files/images/videos), with longer bounded install retries and a send-queue watchdog (bumpAllSendQueues + XMPPConnection checkConnection after 180 s pending in foreground).
+ Rootful only (no /var/jb); rootless deb is on the fork release page only.
+ Tested: WhatsApp 25.1.80 (686433971), iOS 14.3 (18C66) Taurine rootful; text, link, screenshot, small file, video, watchdog armed/recovery logged.
+ Limits: WhatsApp Web companion login stays ~1/10 intermittent (NOT fixed); watchdog tracks only live enqueues while armed; messages already stuck before install must be resent.
+ Fork release: https://github.com/MasterShivnath007/WAMsgFix/releases/tag/v1.0.3
+Author: MasterShivnath007
+Name: WAMsgFix
